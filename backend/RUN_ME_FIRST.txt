@@ -1,0 +1,119 @@
+╔═══════════════════════════════════════════════════════════╗
+║                                                           ║
+║     🛡️  CyberScan Pro - Real-time Ransomware Monitor     ║
+║                                                           ║
+╚═══════════════════════════════════════════════════════════╝
+
+📌 SUPER SIMPLE SETUP (NO ERRORS)
+
+═══════════════════════════════════════════════════════════
+
+STEP 1: Install Package
+─────────────────────────────────────────────────────────
+
+Open PowerShell HERE (in backend folder) and run:
+
+    pip install watchdog
+
+Wait until you see: "Successfully installed watchdog"
+
+═══════════════════════════════════════════════════════════
+
+STEP 2: Start the Monitor
+─────────────────────────────────────────────────────────
+
+Option A (EASIEST):
+    • Double-click: START_MONITOR.bat
+
+Option B (PowerShell):
+    python monitor\file_monitor.py
+
+═══════════════════════════════════════════════════════════
+
+STEP 3: Test It Works
+─────────────────────────────────────────────────────────
+
+1. Keep the monitor window open
+2. Download ANY file from internet
+3. Watch it get scanned automatically!
+
+You'll see:
+    ✅ Safe: filename.ext
+    OR
+    ⚠️  THREAT DETECTED! (file quarantined)
+
+═══════════════════════════════════════════════════════════
+
+✅ WHAT IT DOES:
+
+• Monitors: Downloads, Documents, Desktop folders
+• Scans: Every new file automatically
+• Detects: Ransomware, malware, suspicious files
+• Protects: Quarantines dangerous files
+• Alerts: Shows real-time results in terminal
+
+═══════════════════════════════════════════════════════════
+
+🔄 AUTO-START WITH WINDOWS:
+
+1. Press Win + R
+2. Type: shell:startup
+3. Copy START_MONITOR.bat to that folder
+4. Done! Now runs on every Windows startup
+
+═══════════════════════════════════════════════════════════
+
+📖 NEED MORE HELP?
+
+• README_MONITOR.md  - Full documentation
+• SETUP_GUIDE.md     - Detailed step-by-step guide
+• file_monitor.log   - Error logs (auto-created)
+
+═══════════════════════════════════════════════════════════
+
+🎯 QUICK TEST:
+
+Open PowerShell (while monitor is running):
+
+    echo "test" > $env:USERPROFILE\Downloads\testfile.txt
+
+You should see the monitor scan it!
+
+═══════════════════════════════════════════════════════════
+
+❓ TROUBLESHOOTING:
+
+Problem: "No module named watchdog"
+Fix: pip install watchdog
+
+Problem: "No module named models"  
+Fix: Make sure you're in the backend folder
+
+Problem: Nothing happens
+Fix: Wait 2-3 seconds after downloading file
+
+Problem: Permission error
+Fix: Run PowerShell as Administrator
+
+═══════════════════════════════════════════════════════════
+
+🛡️ YOU'RE PROTECTED!
+
+The monitor scans files BEFORE you open them.
+Dangerous files are quarantined automatically.
+Safe files pass through normally.
+
+═══════════════════════════════════════════════════════════
+
+💡 PRO TIPS:
+
+✓ Keep monitor running while downloading files
+✓ Check quarantine\ folder for blocked files
+✓ Review file_monitor.log for details
+✓ Add to Windows startup for 24/7 protection
+
+═══════════════════════════════════════════════════════════
+
+Ready? Run STEP 1 now! →  pip install watchdog
+
+═══════════════════════════════════════════════════════════
